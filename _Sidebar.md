@@ -1,5 +1,5 @@
-[Home]()
-[Commands](Commands)
+## [Home]()
+## [Commands](Commands)
 
 ## Setup
 1. [Local Setup](Local-Setup)
