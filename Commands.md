@@ -7,21 +7,21 @@ _If you wanted to send command that has the same name as telegram commands, plea
 
 ## Main commands
 
-* /start <username> <server> <version> <password>
-* /select <username> - Select certain minecraft instance
-* /status - Show status of all minecraft instance
-* /helps - Show this message?
-* /filter <text> - Filter chat / message, prevent sent to telegram
-* /listen - Toggle listen mode
-* /send <message> - Send message to chat
+* `/start <username> <server> <version> <password>`
+* `/select <username>` - Select certain minecraft instance
+* `/status` - Show status of all minecraft instance
+* `/helps` - Show this message?
+* `/filter <text>` - Filter chat / message, prevent sent to telegram
+* `/listen` - Toggle listen mode
+* `/send <message>` - Send message / command to the minecraft chat
 
 ## Minecraft commands
 
-* /consume - Consume currently held  item
-* /equip <name> <destination> - Equip item from inventory
-* /inventory - Show current inventory
-* /use_item - Use / activate currently held  item
-* /toss <name> <amount> - Toss / throw item
-* /chest - Open chest / curently opened chest
-* /quit - Quit current instance
+* `/consume` - Consume currently held  item
+* `/equip <name> <destination>` - Equip item from inventory
+* `/inventory` - Show current inventory
+* `/use_item` - Use / activate currently held  item
+* `/toss <name> <amount>` - Toss / throw item
+* `/chest` - Open chest / curently opened chest
+* `/quit` - Quit current instance
 
