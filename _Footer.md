@@ -1,0 +1,1 @@
+Wiki of [minetelegram](https://github.com/hexatester/minetelegram) © Copyright 2020
