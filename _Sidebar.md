@@ -1,4 +1,4 @@
-## [Home]()
+## [Home](Home)
 ## [Commands](Commands)
 
 ## [Setup](Setup)
