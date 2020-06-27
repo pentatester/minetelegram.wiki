@@ -1,10 +1,10 @@
 ## [Home]()
 ## [Commands](Commands)
 
-## Setup
-1. [Local Setup](Local-Setup)
-2. [Heroku Setup](Heroku-Setup)
-3. [As Mineflayer Plugin](As-Mineflayer-Plugin)
+## [Setup](Setup)
+1. [Local Setup](Setup#local-setup)
+2. [Heroku Setup](Setup#Heroku-Setup)
+3. [As Mineflayer Plugin](Setup#As-Mineflayer-Plugin)
 
 ## [Extensions](Extensions)
 1. [Adding telegram command](Extensions#adding-telegram-command)
