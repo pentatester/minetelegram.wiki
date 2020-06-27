@@ -1,7 +1,7 @@
 ***
 
 This is telegram commands, not minecraft commands.
-_If you wanted to send command that has the same name as telegram commands, please use `/send` command._
+_If you wanted to send minecraft command that has the same name as telegram commands, please use `/send` command._
 
 ***
 
